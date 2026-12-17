@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>꿀템상회 — 상품 링크 모음</title>
 <style>
-  :root{--honey:#FFC53D;--cream:#FFF4D8;--paper:#FFF9EA;--brown:#3A2513;--coral:#FF7A45;--muted:#7A5A33}
+  :root{--honey:#FFC53D;--cream:#FFF4D8;--paper:#FFF9EA;--brown:#3A2513;--coral:#FF7A45;--muted:#7A5A33;--blue:#2563EB;--pink:#DB2777}
   *{box-sizing:border-box}
   body{margin:0;background:var(--cream);color:var(--brown);font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all}
   .wrap{max-width:680px;margin:0 auto;padding:28px 18px 60px}
@@ -14,18 +14,25 @@
   h1{font-size:30px;margin:0;letter-spacing:-1px}
   .tag{color:var(--muted);font-size:15px;margin-top:4px}
   .card{background:var(--paper);border:2px solid #EAD3A2;border-radius:22px;padding:18px;margin-top:16px}
-  .card h2{font-size:20px;margin:0 0 8px}
-  .item{display:block;text-decoration:none;color:inherit;background:#fff;border:2px solid #EAD3A2;border-radius:18px;padding:16px;margin:10px 0}
+  .card h2{font-size:20px;margin:0 0 6px}
+  .item{display:block;text-decoration:none;color:inherit;background:#fff;border:2px solid #EAD3A2;border-radius:18px;padding:14px;margin:10px 0}
   .item:active{transform:scale(.99)}
-  .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
-  .cta{display:inline-block;background:var(--coral);color:#fff;font-size:13px;font-weight:800;padding:8px 14px;border-radius:12px;white-space:nowrap}
-  .num{display:inline-block;background:var(--honey);border-radius:20px;padding:3px 10px;font-size:13px;font-weight:700}
-  .name{font-size:18px;font-weight:800;margin:8px 0 2px}
-  .price{font-size:24px;font-weight:900;color:var(--coral)}
-  .desc{font-size:14px;color:var(--muted);margin-top:4px}
+  .row{display:flex;align-items:center;gap:12px}
+  .thumb{width:74px;height:74px;border-radius:14px;object-fit:contain;background:#fff;border:1px solid #F1E3C2;flex-shrink:0}
+  .info{flex:1;min-width:0}
+  .cta{display:inline-block;background:var(--coral);color:#fff;font-size:13px;font-weight:800;padding:8px 13px;border-radius:12px;white-space:nowrap;flex-shrink:0}
+  .cta.m{background:var(--blue)}
+  .cta.w{background:var(--pink)}
+  .num{display:inline-block;background:var(--honey);border-radius:20px;padding:3px 10px;font-size:12px;font-weight:800}
+  .num.m{background:#DBEAFE;color:#1E40AF}
+  .num.w{background:#FCE7F3;color:#9D174D}
+  .name{font-size:16.5px;font-weight:800;margin:6px 0 2px;line-height:1.3}
+  .price{font-size:21px;font-weight:900;color:var(--coral)}
+  .price.m{color:var(--blue)}
+  .price.w{color:var(--pink)}
+  .desc{font-size:13.5px;color:var(--muted);margin-top:3px}
   .btn{display:block;text-align:center;background:var(--brown);color:#FFE08A;font-weight:800;text-decoration:none;border-radius:16px;padding:14px;margin-top:14px}
   .notice{font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:18px}
-  .yt{color:var(--brown);font-weight:800;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -34,17 +41,105 @@
     <img src="avatar.png" alt="꿀템상회">
     <div>
       <h1>꿀템상회</h1>
-      <div class="tag">매일 하나, 사고 싶어지는 꿀템만 골라 옵니다</div>
+      <div class="tag">검색량·판매량 터진 쿠팡 꿀템만 골라 연결합니다</div>
     </div>
   </header>
 
   <div class="card">
-    <h2>🍯 이번 영상에 나온 겨울 실속템 3</h2>
+    <h2>🔥 남자들이 환장하는 베스트 TOP 3</h2>
+    <div class="desc">가격은 2026.12.17 쿠팡 로켓배송 기준 · 변동될 수 있어요</div>
+
+    <a class="item" href="https://link.coupang.com/a/jywpAqIVt6" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/m01_g102.jpg" alt="로지텍 G102">
+        <div class="info">
+          <span class="num m">#M1 · 게이밍</span>
+          <div class="name">로지텍 G102 유선 마우스 2세대, 블랙</div>
+          <div class="price m">14,870원 <span style="font-size:13px;font-weight:700">(49%↓)</span></div>
+          <div class="desc">가전디지털 TOP10 스테디셀러</div>
+        </div>
+        <span class="cta m">쿠팡 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jywqXqan9M" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/m02_sinjimoru65w.jpg" alt="신지모루 65W GaN 충전기">
+        <div class="info">
+          <span class="num m">#M2 · 테크</span>
+          <div class="name">신지모루 O PD 65W GaN 3포트 초고속 접지 충전기</div>
+          <div class="price m">22,900원 <span style="font-size:13px;font-weight:700">(58%↓)</span></div>
+          <div class="desc">노트북·폰·워치 3대 동시 고속충전</div>
+        </div>
+        <span class="cta m">쿠팡 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jyws9BV2qW" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/m03_philips3000.jpg" alt="필립스 3000 전기면도기">
+        <div class="info">
+          <span class="num m">#M3 · 그루밍</span>
+          <div class="name">필립스 3000 시리즈 전기면도기 S3243/12</div>
+          <div class="price m">70,680원 <span style="font-size:13px;font-weight:700">(60%↓)</span></div>
+          <div class="desc">정가 17.7만 → 60% 대폭 할인</div>
+        </div>
+        <span class="cta m">쿠팡 보기 →</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>✨ 여자들이 환장하는 베스트 TOP 3</h2>
+    <div class="desc">가격은 2026.12.17 쿠팡 로켓배송 기준 · 변동될 수 있어요</div>
+
+    <a class="item" href="https://link.coupang.com/a/jywveTuqOG" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/w01_dokdo.jpg" alt="라운드랩 독도 토너">
+        <div class="info">
+          <span class="num w">#W1 · 스킨케어</span>
+          <div class="name">라운드랩 1025 독도 토너 500ml</div>
+          <div class="price w">12,300원 <span style="font-size:13px;font-weight:700">(59%↓)</span></div>
+          <div class="desc">쿠팡 뷰티 TOP10 · 국민 대용량 토너</div>
+        </div>
+        <span class="cta w">쿠팡 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jywwrP9X6O" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/w02_drg_snail.jpg" alt="닥터지 블랙 스네일 크림 듀오">
+        <div class="info">
+          <span class="num w">#W2 · 보습</span>
+          <div class="name">닥터지 블랙 스네일 크림 듀오 50ml × 2개</div>
+          <div class="price w">20,170원 <span style="font-size:13px;font-weight:700">(62%↓)</span></div>
+          <div class="desc">쿠팡 뷰티 TOP10 · 리뷰 9,999+ 겨울 탄력크림</div>
+        </div>
+        <span class="cta w">쿠팡 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jywxNMBhZI" target="_blank" rel="noopener">
+      <div class="row">
+        <img class="thumb" src="images/w03_kerasys.jpg" alt="케라시스 케라마이드 트리트먼트">
+        <div class="info">
+          <span class="num w">#W3 · 헤어케어</span>
+          <div class="name">케라시스 케라마이드 극손상 헤어트리트먼트 1L</div>
+          <div class="price w">9,500원 <span style="font-size:13px;font-weight:700">(35%↓)</span></div>
+          <div class="desc">리뷰 9만+ · 미용실급 대용량 홈케어</div>
+        </div>
+        <span class="cta w">쿠팡 보기 →</span>
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>🍯 겨울 실속템 TOP 3 (ep01)</h2>
     <div class="desc">가격은 2026.12.17 쿠팡 기준 · 변동될 수 있어요</div>
 
     <a class="item" href="https://link.coupang.com/a/jyqzZUj9s4" target="_blank" rel="noopener">
       <div class="row">
-        <div>
+        <div class="info">
           <span class="num">#01 · 방한</span>
           <div class="name">핫타임 핫팩 핫 보온대 160g × 50개</div>
           <div class="price">28,000원</div>
@@ -55,7 +150,7 @@
     </a>
     <a class="item" href="https://link.coupang.com/a/jyqB0iCwpM" target="_blank" rel="noopener">
       <div class="row">
-        <div>
+        <div class="info">
           <span class="num">#02 · 가습</span>
           <div class="name">홈플래닛 초음파 가습기 4L</div>
           <div class="price">23,690원</div>
@@ -66,7 +161,7 @@
     </a>
     <a class="item" href="https://link.coupang.com/a/jyqErMIZoG" target="_blank" rel="noopener">
       <div class="row">
-        <div>
+        <div class="info">
           <span class="num">#03 · 침실</span>
           <div class="name">코멧 홈 양면 극세사 솔리드 차렵이불</div>
           <div class="price">19,990원</div>
@@ -87,7 +182,7 @@
   </div>
 
   <div class="notice">
-    이 페이지는 쿠팡 파트너스·토스 쉐어링크 활동의 일환으로, 링크를 통한 구매 시 일정액의 수수료를 제공받을 수 있습니다.<br>
+    이 페이지는 쿠팡 파트너스 활동의 일환으로, 링크를 통한 구매 시 일정액의 수수료를 제공받을 수 있습니다.<br>
     상품의 가격과 옵션은 게시 시점 기준이며 달라질 수 있습니다.
   </div>
 </div>
